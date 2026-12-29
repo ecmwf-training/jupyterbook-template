@@ -41,3 +41,7 @@ Before submitting, make sure:
 - [ ] GitHub Pages [is turned on](content/howto/review-book.md) in the repo settings.
 - [ ] Deployed Jupyter Book URL is included above
 - [ ] Manual-review self-check is completed above, with `N/A` used where a criterion is not applicable.
+
+### Contributor Declaration
+
+By opening this pull request, I affirm that all authors agree to the [Contributor License Agreement](https://github.com/ecmwf/codex/blob/main/Legal/Contributor-License-Agreement.md).
